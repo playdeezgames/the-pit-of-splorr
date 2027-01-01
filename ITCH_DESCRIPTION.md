@@ -67,5 +67,5 @@ The code, the sounds and the text were made by Claude Code, an AI agent, at the 
 - AI disclosure: Yes (Code, Sounds, Text).
 - External link: "Latest version (GitHub Pages)", https://playdeezgames.github.io/the-pit-of-splorr/
 - Cover: `assets/cover.png`. Screenshots: all of `assets/screenshots/`, in order.
-- Gameplay video or trailer: not on YouTube yet.
+- Gameplay video or trailer: https://www.youtube.com/watch?v=9D-kGZy_vM8 (unlisted since January 1, 2027).
 - Making the page public needs the user's yes.
