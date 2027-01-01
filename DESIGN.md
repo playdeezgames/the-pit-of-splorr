@@ -9,6 +9,7 @@ for this game, on any page.
 - The player moves one row at a time; rows wrap around the sides.
 - Real time.
 - The name: The Pit of SPLORR!!
+- How it plays, after trying it: "keep it. is is as frustrating as anything!" The frustration is part of the game: do not soften or retune it unasked.
 
 ## The agent's provisional choices
 
