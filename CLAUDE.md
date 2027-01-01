@@ -33,5 +33,7 @@ For scripts and pictures: `qa_start(seed)`, `qa_row(y, mask)`, `qa_piece(kind, t
 ## Rules (from the vault's `Home.md`, `/home/yermom/git/bok-of-splorr/splorr`)
 
 - Never `git push` or ship unless the user says so ("push" is `git push`; "ship" is itch.io).
-- Local only: no GitHub repo yet. GitHub Pages is the default for a new game, and making the repo public is the
-  user's call.
+- GitHub Pages: the repo is public (https://github.com/playdeezgames/the-pit-of-splorr) and Pages serves `main`
+  `/docs` at https://playdeezgames.github.io/the-pit-of-splorr/ (since January 1, 2027). To update it, run
+  `tools/pages.sh`, commit `docs/`, and push only when the user says push.
+- itch.io: nothing booked and no page yet.
