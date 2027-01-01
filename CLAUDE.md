@@ -39,5 +39,5 @@ For scripts and pictures: `qa_start(seed)`, `qa_row(y, mask)`, `qa_piece(kind, t
 - GitHub Pages: the repo is public (https://github.com/playdeezgames/the-pit-of-splorr) and Pages serves `main`
   `/docs` at https://playdeezgames.github.io/the-pit-of-splorr/ (since January 1, 2027). To update it, run
   `tools/pages.sh`, commit `docs/`, and push only when the user says push.
-- itch.io: no page yet; first release booked for February 24, 2027 (Coxswain 123); materials approved by the user January 1, 2027 ("Approve all"). Ship only on
+- itch.io: a draft page since January 1, 2027 (https://thegrumpygamedev.itch.io/the-pit-of-splorr); first release booked for February 24, 2027 (Coxswain 123); materials approved by the user January 1, 2027 ("Approve all"). Ship only on
   the user's "ship".

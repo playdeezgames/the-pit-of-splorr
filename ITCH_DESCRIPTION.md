@@ -1,4 +1,4 @@
-<!-- https://thegrumpygamedev.itch.io/the-pit-of-splorr (the page does not exist yet). Not a jam entry. To be filled in through the user's Chrome;
+<!-- https://thegrumpygamedev.itch.io/the-pit-of-splorr (DRAFT page created January 1, 2027; edit at https://itch.io/game/edit/5879473). Not a jam entry. Filled in through the user's Chrome;
      nothing here is published by the repo. Copy, cover and screenshots approved by the user January 1, 2027 ("Approve all"). -->
 
 # The Pit of SPLORR!!
@@ -63,7 +63,7 @@ The code, the sounds and the text were made by Claude Code, an AI agent, at the 
 - Embed: "Click to launch in fullscreen" (the user's rule). Mobile friendly: yes, portrait.
 - Pricing: no payments.
 - Classification: Games. Release status: Released. Genre: Puzzle. Custom noun: Metaphor.
-- Tags: puzzle, arcade, falling-blocks, retro, singleplayer, short, high-score, difficult, funny. Never the trademarked name of the game it turns inside out.
+- Tags (itch.io says not to repeat the genre): arcade, falling-blocks, retro, singleplayer, short, high-score, difficult, funny. Never the trademarked name of the game it turns inside out.
 - AI disclosure: Yes (Code, Sounds, Text).
 - External link: "Latest version (GitHub Pages)", https://playdeezgames.github.io/the-pit-of-splorr/
 - Cover: `assets/cover.png`. Screenshots: all of `assets/screenshots/`, in order.
