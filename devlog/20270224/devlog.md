@@ -1,4 +1,5 @@
-<!-- For February 24, 2027. DRAFT, not yet approved by the user; posting it also needs the user's yes on the day.
+<!-- For February 24, 2027. Approved by the user January 1, 2027 ("Approve all"); posting it still needs the
+     user's yes on the day.
      Post type: Major update or launch. Picture: assets/screenshots/04-burp.png. -->
 
 # The Pit of SPLORR!!: you are the pit

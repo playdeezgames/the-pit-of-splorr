@@ -1,5 +1,5 @@
 <!-- https://thegrumpygamedev.itch.io/the-pit-of-splorr (the page does not exist yet). Not a jam entry. To be filled in through the user's Chrome;
-     nothing here is published by the repo. DRAFT: copy, cover and screenshots not yet approved by the user. -->
+     nothing here is published by the repo. Copy, cover and screenshots approved by the user January 1, 2027 ("Approve all"). -->
 
 # The Pit of SPLORR!!
 
